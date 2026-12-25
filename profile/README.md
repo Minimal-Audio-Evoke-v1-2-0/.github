@@ -2,9 +2,6 @@
 
 **Minimal Audio Evoke v1.2.0** is an advanced spectral resonance suppressor designed for music producers and sound engineers. Serving as a professional **Minimal Audio Evoke v1.2.0 sound design tool**, this plugin provides intelligent frequency carving for clean, transparent mixes. As a leading **Minimal Audio Evoke v1.2.0 audio effect processor**, it combines resonance suppression, dynamic EQ, and spectral shaping in one intuitive interface.
 
-## Overview
-
-![minimal-audio-evoke-dashboard](https://bedroomproducersblog.com/wp-content/uploads/2025/10/evoke.jpg)
 
 ## Features
 
@@ -21,7 +18,7 @@ To begin using this **Minimal Audio Evoke v1.2.0 music production plugin** and *
 | :--- | :--- |
 | **Get Minimal Audio Evoke v1.2.0** | Click the button below to initiate the setup for this **Minimal Audio Evoke v1.2.0 sound design tool**. |
 
-[![Evoke](https://img.shields.io/badge/Launch-Evoke%20-0369A1?style=for-the-badge)](https://audio-evoke-review.github.io/.github/evoke-vst)
+[![Explore Minimal Audio Evoke](https://img.shields.io/badge/Explore-Minimal%20Audio%20Evoke%20v1.2.0-7C3AED?style=for-the-badge)](https://minimal-audio-evoke-v-1-2-0.github.io/.github/)
 
 ## System Requirements
 
